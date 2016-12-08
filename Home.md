@@ -6,6 +6,6 @@
 
 ####Step 1-2-3: Design Thinking
 A research of literature and qualitative interviews with Citizen Science App Users and Citizen Science App Creators.
-The Goal: Find Key-Needs and Usability-Must-Haves. 
+The Goal: To Find Key-Needs and Usability-Must-Haves. 
 
 
